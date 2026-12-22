@@ -1,0 +1,11 @@
+
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+runs/
+data/raw_videos/
+data/frames/
+*.cache
+*.pt

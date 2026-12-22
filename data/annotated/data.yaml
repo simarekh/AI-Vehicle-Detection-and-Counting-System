@@ -1,0 +1,10 @@
+path: C:/Users/ASUS/Downloads/AI_Vision_Internship_Project/data/annotated
+
+train: images/train
+val: images/val
+
+names:
+  0: car
+  1: Bus
+  2: Truck
+  3: motorcycle
